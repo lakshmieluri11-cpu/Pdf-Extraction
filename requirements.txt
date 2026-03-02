@@ -1,0 +1,9 @@
+openai>=1.0.0
+pypdf
+pydantic
+tiktoken
+python-dotenv
+pytesseract
+pdf2image
+Pillow
+streamlit
